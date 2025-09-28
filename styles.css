@@ -95,6 +95,14 @@ body {
   background-size: 60% auto;
 }
 
+/* Media query for smaller screens */
+@media (max-width: 768px) {
+  #section1 {
+    background-position-x: center;
+    background-size: cover;
+  }
+}
+
 #section2 {
   width: 100vw;
   min-height: 100vh;
@@ -215,7 +223,7 @@ section {
 .container {
   padding-left: 0 !important;
   padding-right: 0 !important;
-  max-width: 95% !important;
+  max-width: 100% !important;
 }
 
 .footer-icon {
